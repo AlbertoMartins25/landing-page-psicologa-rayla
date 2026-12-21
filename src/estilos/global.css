@@ -1,0 +1,279 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte-padrao);
+  font-size: var(--tam-base);
+  line-height: 1.7;
+  color: var(--texto-principal);
+  background-color: var(--superficie-marfim);
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+}
+
+/* Acessibilidade: foco visível elegante */
+:focus-visible {
+  outline: 2px solid var(--cor-lilas);
+  outline-offset: 3px;
+}
+
+/* Link de pular para o conteúdo principal */
+.pular-conteudo {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  background: var(--cor-ameixa);
+  color: var(--superficie-branca);
+  font-size: var(--tam-sm);
+  font-weight: 500;
+  border-radius: var(--raio-xs);
+  transition: top var(--transicao-rapida);
+}
+
+.pular-conteudo:focus {
+  top: 1rem;
+}
+
+/* Recipiente padrão */
+.recipiente {
+  width: 100%;
+  max-width: var(--largura-maxima);
+  margin-inline: auto;
+  padding-inline: var(--margem-lateral);
+}
+
+/* Etiqueta Editorial */
+.etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.38rem 0.9rem;
+  border: 1px solid var(--borda-media);
+  border-radius: var(--raio-xs);
+  font-size: var(--tam-xs);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cor-ameixa);
+  background: rgba(243, 240, 247, 0.65);
+}
+
+.etiqueta--escuro {
+  border-color: var(--borda-sobre-escuro);
+  color: var(--cor-lilas);
+  background: rgba(219, 162, 233, 0.08);
+}
+
+/* Tipografia de Títulos */
+.titulo-destaque {
+  font-family: var(--fonte-editorial);
+  font-weight: 400;
+  font-size: var(--tam-h1);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+}
+
+.titulo-secao {
+  font-family: var(--fonte-editorial);
+  font-weight: 500;
+  font-size: var(--tam-h2);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--texto-principal);
+}
+
+.titulo-secao--claro {
+  color: var(--texto-sobre-escuro);
+}
+
+.subtitulo-secao {
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  line-height: 1.75;
+  color: var(--texto-secundario);
+  font-weight: 400;
+}
+
+.subtitulo-secao--claro {
+  color: var(--texto-sobre-escuro-suave);
+}
+
+/* Botões de Agendamento Padronizados */
+.botao-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  white-space: nowrap;
+  padding: 0.95rem 1.75rem;
+  border-radius: var(--raio-xs);
+  border: 1px solid transparent;
+  font-size: var(--tam-xs);
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  transition:
+    transform var(--transicao-rapida),
+    background-color var(--transicao-rapida),
+    border-color var(--transicao-rapida),
+    color var(--transicao-rapida),
+    box-shadow var(--transicao-rapida);
+}
+
+.botao-cta svg {
+  transition: transform var(--transicao-rapida);
+  flex-shrink: 0;
+}
+
+.botao-cta:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.botao-cta--primario {
+  background-color: var(--cor-ameixa);
+  color: var(--superficie-branca);
+  box-shadow: 0 10px 24px rgba(115, 0, 100, 0.2);
+}
+
+.botao-cta--primario:hover {
+  background-color: var(--cor-ameixa-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(115, 0, 100, 0.28);
+}
+
+.botao-cta--claro {
+  background: linear-gradient(135deg, #f7f2fb 0%, #ead5f2 100%);
+  color: var(--cor-ameixa-escuro);
+  box-shadow: 0 10px 28px rgba(19, 1, 17, 0.22);
+}
+
+.botao-cta--claro:hover {
+  background: linear-gradient(135deg, #ffffff 0%, #f1e1f7 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(19, 1, 17, 0.3);
+}
+
+.botao-cta--contorno-claro {
+  background: transparent;
+  border-color: rgba(243, 240, 247, 0.42);
+  color: var(--superficie-branca);
+}
+
+.botao-cta--contorno-claro:hover {
+  background: rgba(243, 240, 247, 0.12);
+  border-color: var(--cor-lilas);
+  transform: translateY(-2px);
+}
+
+.botao-cta--compacto {
+  padding: 0.72rem 1.25rem;
+  font-size: 0.72rem;
+}
+
+/* Aviso elegante quando WhatsApp ainda está em modo placeholder */
+.aviso-wa-fundo {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: rgba(36, 4, 32, 0.56);
+  backdrop-filter: blur(6px);
+}
+
+.aviso-wa-cartao {
+  width: 100%;
+  max-width: 460px;
+  padding: 2rem;
+  background: var(--superficie-branca);
+  border: 1px solid var(--borda-sutil);
+  border-radius: var(--raio-md);
+  box-shadow: var(--sombra-flutuante);
+  color: var(--texto-principal);
+}
+
+.aviso-wa-cartao h3 {
+  font-family: var(--fonte-editorial);
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: var(--cor-ameixa-escuro);
+  margin-bottom: 0.75rem;
+}
+
+.aviso-wa-cartao p {
+  font-size: 0.94rem;
+  color: var(--texto-secundario);
+  margin-bottom: 1rem;
+}
+
+.aviso-wa-previa {
+  padding: 0.9rem 1rem;
+  background: var(--cor-lilas-claro);
+  border-left: 3px solid var(--cor-ameixa);
+  border-radius: var(--raio-xs);
+  font-size: 0.875rem;
+  color: var(--texto-principal);
+  margin-bottom: 1.25rem;
+}
+
+.aviso-wa-acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .botao-cta,
+  .botao-cta svg {
+    transition: none;
+  }
+  .botao-cta:hover,
+  .botao-cta:hover svg {
+    transform: none;
+  }
+}

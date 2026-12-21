@@ -1,0 +1,62 @@
+:root {
+  /* Paleta Oficial da Identidade Visual — Rayla Barros */
+  --cor-ameixa: #730064;
+  --cor-ameixa-hover: #5b004f;
+  --cor-ameixa-escuro: #3b0234;
+  --cor-ameixa-noturno: #240420;
+  --cor-lilas: #dba2e9;
+  --cor-lilas-claro: #f3f0f7;
+
+  /* Superfícies Neutras Derivadas */
+  --superficie-marfim: #faf8fc;
+  --superficie-branca: #ffffff;
+  --superficie-suave: #f3f0f7;
+  --superficie-escura: #3b0234;
+  --superficie-rodape: #240420;
+
+  /* Tipografia e Contraste */
+  --texto-principal: #2a1228;
+  --texto-secundario: #5c495a;
+  --texto-suave: #766174;
+  --texto-sobre-escuro: #f8f4fb;
+  --texto-sobre-escuro-suave: rgba(243, 240, 247, 0.78);
+
+  /* Linhas e Divisores */
+  --borda-sutil: rgba(115, 0, 100, 0.12);
+  --borda-media: rgba(115, 0, 100, 0.24);
+  --borda-sobre-escuro: rgba(219, 162, 233, 0.26);
+
+  /* Sombras Difusas e Elegantes */
+  --sombra-suave: 0 18px 44px rgba(59, 2, 52, 0.08);
+  --sombra-cartao: 0 10px 30px rgba(59, 2, 52, 0.06);
+  --sombra-flutuante: 0 14px 32px rgba(36, 4, 32, 0.22);
+
+  /* Tipografia */
+  --fonte-editorial: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --fonte-padrao: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Escala Tipográfica Fluida */
+  --tam-xs: 0.78rem;
+  --tam-sm: 0.875rem;
+  --tam-base: 1rem;
+  --tam-md: 1.125rem;
+  --tam-lg: clamp(1.25rem, 1.8vw, 1.5rem);
+  --tam-h2: clamp(2.1rem, 3.6vw, 3.15rem);
+  --tam-h1: clamp(2.65rem, 4.9vw, 4.35rem);
+
+  /* Layout e Espaçamentos */
+  --largura-maxima: 1200px;
+  --margem-lateral: clamp(1.25rem, 4vw, 3rem);
+  --espacamento-secao: clamp(4.5rem, 8vw, 7.5rem);
+
+  /* Raios Contidos (Estética Editorial) */
+  --raio-xs: 4px;
+  --raio-sm: 8px;
+  --raio-md: 14px;
+  --raio-pilula: 999px;
+
+  /* Transições */
+  --curva-suave: cubic-bezier(0.22, 1, 0.36, 1);
+  --transicao-rapida: 220ms var(--curva-suave);
+  --transicao-padrao: 380ms var(--curva-suave);
+}

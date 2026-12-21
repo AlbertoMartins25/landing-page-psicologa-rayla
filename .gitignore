@@ -1,0 +1,15 @@
+# Dependências e build
+node_modules/
+dist/
+
+# Arquivos originais de mídia (mantidos apenas localmente)
+fotos/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Logs e sistema operacional
+*.log
+.DS_Store
+Thumbs.db
