@@ -40,7 +40,7 @@ export const configuracaoSite = {
   inicio: {
     etiqueta: 'Psicóloga Clínica • CRP 22/08476',
     tituloLinha1: 'Um espaço de acolhimento',
-    tituloLinha2: 'para cuidar de você.',
+    tituloLinha2: 'para cuidar de você!',
     subtitulo:
       'Psicoterapia conduzida com ética, escuta qualificada e sensibilidade. Um lugar seguro para compreender suas emoções, fortalecer sua autonomia e atravessar momentos difíceis com cuidado.',
     textoBotao: 'Agendar meu atendimento',
@@ -53,7 +53,7 @@ export const configuracaoSite = {
     destaque:
       'Olá, sou Rayla Barros, psicóloga inscrita no CRP 22/08476. Acredito na psicoterapia como um espaço de encontro genuíno, onde cada história é escutada e respeitada.',
     paragrafos: [
-      'O processo terapêutico oferece um ambiente seguro para olhar com mais clareza para aquilo que pesa, reconhecer padrões e construir caminhos mais saudáveis na relação consigo mesmo e com o mundo.',
+      'O processo terapêutico oferece um ambiente seguro para olhar com mais clareza para aquilo que afeta, reconhecer padrões e construir caminhos mais saudáveis na relação consigo mesmo e com o mundo.',
       'Meu compromisso é oferecer um acompanhamento humano, ético e individualizado, pautado pelo respeito à singularidade de cada pessoa e pelas diretrizes do Código de Ética Profissional do Psicólogo.',
     ],
     // Campos estruturados para preenchimento com dados específicos da profissional
@@ -84,9 +84,9 @@ export const configuracaoSite = {
 
   beneficiosTerapia: {
     etiqueta: 'Como a psicoterapia pode ajudar',
-    titulo: 'Possibilidades de cuidado ao longo do processo terapêutico.',
+    titulo: 'Possibilidades de cuidado ao longo do processo terapêutico',
     descricao:
-      'A psicoterapia não oferece fórmulas prontas nem promessas imediatas. Ela constrói, junto com você, um espaço de reflexão, acolhimento e desenvolvimento emocional.',
+      'A psicoterapia não oferece fórmulas prontas, nem promessas imediatas. Ela constrói, junto com você, um espaço de reflexão, acolhimento e desenvolvimento emocional.',
     itens: [
       {
         numero: '',
