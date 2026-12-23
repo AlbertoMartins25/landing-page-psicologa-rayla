@@ -49,7 +49,7 @@ export const configuracaoSite = {
 
   sobre: {
     etiqueta: 'Sobre a psicóloga',
-    titulo: 'Escuta acolhedora, ética profissional e cuidado singular.',
+    titulo: 'Escuta acolhedora, ética profissional e cuidado singular',
     destaque:
       'Olá, sou Rayla Barros, psicóloga inscrita no CRP 22/08476. Acredito na psicoterapia como um espaço de encontro genuíno, onde cada história é escutada e respeitada.',
     paragrafos: [
@@ -123,7 +123,7 @@ export const configuracaoSite = {
 
   modalidades: {
     etiqueta: 'Modalidade de atendimento',
-    titulo: 'Flexibilidade e acolhimento para o seu momento.',
+    titulo: 'Flexibilidade e acolhimento para o seu momento',
     descricao:
       'Consulte a disponibilidade dos horários de atendimento diretamente pelo WhatsApp.',
     itens: [
@@ -169,7 +169,7 @@ export const configuracaoSite = {
 
   duvidasFrequentes: {
     etiqueta: 'Dúvidas frequentes',
-    titulo: 'Informações importantes antes da sua primeira sessão.',
+    titulo: 'Informações importantes antes da sua primeira sessão',
     itens: [
       {
         pergunta: 'Como funciona a primeira sessão?',
@@ -196,7 +196,7 @@ export const configuracaoSite = {
 
   chamadaFinal: {
     etiqueta: 'Dê o primeiro passo',
-    titulo: 'Cuidar de si também é um gesto de coragem.',
+    titulo: 'Cuidar de si também é um gesto de coragem',
     descricao:
       'Se você sente que este é o momento de buscar escuta e acolhimento profissional, te convido a dar este primeiro passo.',
     textoBotao: 'Agendar meu atendimento',
