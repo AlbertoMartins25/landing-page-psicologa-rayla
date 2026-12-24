@@ -25,9 +25,9 @@ export const configuracaoSite = {
   },
 
   redesSociais: {
-    // PLACEHOLDER: Preencha com o @ oficial do Instagram e a URL completa quando confirmados.
-    instagramUsuario: '',
-    instagramUrl: '',
+    instagramUsuario: '@psi_raylabarros',
+    instagramUrl: 'https://www.instagram.com/psi_raylabarros/',
+    email: 'raylabarrospsicologia@gmail.com',
   },
 
   navegacao: [

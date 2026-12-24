@@ -1,4 +1,4 @@
-import { Instagram, MessageCircle } from 'lucide-react';
+import { Instagram, Mail, MessageCircle } from 'lucide-react';
 import { configuracaoSite, obterLinkWhatsApp } from '../config/configuracaoSite';
 import { BotaoAgendamento } from '../componentes/BotaoAgendamento';
 import logoClaro from '../ativos/imagens/logo-claro.png';
@@ -87,6 +87,16 @@ export function SecaoRodape({ aoClicarNaoConfigurado }) {
                 >
                   <Instagram size={17} strokeWidth={1.7} aria-hidden="true" />
                   <span>{redesSociais.instagramUsuario || 'Instagram'}</span>
+                </a>
+              )}
+
+              {redesSociais.email && (
+                <a
+                  href={`mailto:${redesSociais.email}`}
+                  className="rodape__canal"
+                >
+                  <Mail size={17} strokeWidth={1.7} aria-hidden="true" />
+                  <span>{redesSociais.email}</span>
                 </a>
               )}
             </div>
